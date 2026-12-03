@@ -20,7 +20,7 @@
  
 - **Number of Hops:** 4
 - **Any \*\*\* hops?** No
-- **Destination Reachd:** Yes
+- **Destination Reached:** Yes at hop number 4
 
 
 ### DNS Comparison
@@ -28,12 +28,12 @@
 **IPv4 addresss**
 
 - Results from default dns: 142.250.205.206
-- Results from Cloudflare DNS: Multiple addresses such as 142.250.134.101
+- Results from Cloudflare DNS(1.1.1.1): Multiple addresses such as 142.250.134.101
 
 **IPv6 address**
 
 - Results from default dns: 2404:6800:4009:81e::200e
-- Results from Cloudflare DNS: Multiple addresses
+- Results from Cloudflare DNS(1.1.1.1): Multiple addresses
 
 **Comparison between the Default DNS and Cloudflare DNS**
 

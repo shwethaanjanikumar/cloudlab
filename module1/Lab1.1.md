@@ -1,5 +1,5 @@
  
-# Lab 1.1 – Networking Commands: Findings
+# Lab 1.1 Findings
 
 ## 1. My VM Details
 

@@ -5,7 +5,7 @@
 
 - **Cloud Provider:** Oracle Cloud Infrastructure (OCI)
 - **Region:** ap-hyderabad-1
-- **Operating System:** Ubuntu 22.04.5 
+- **Operating System:** Ubuntu 22.04
 
 ## Experiment Results
 

@@ -5,8 +5,7 @@
 
 - **Cloud Provider:** Oracle Cloud Infrastructure (OCI)
 - **Region:** ap-hyderabad-1
-- **Operating System:** Ubuntu 22.04.5 LTS
-- **Private IP Address:** 10.0.0.219
+- **Operating System:** Ubuntu 22.04.5 
 
 ## Experiment Results
 

@@ -1,14 +1,14 @@
  
 # Lab 1.1 Findings
 
-## 1. My VM Details
+## My VM Details
 
 - **Cloud Provider:** Oracle Cloud Infrastructure (OCI)
 - **Region:** [Enter your OCI region]
 - **Operating System:** Ubuntu 22.04.5 LTS
 - **Private IP Address:** 10.0.0.219
 
-## 2. Experiment Results
+## Experiment Results
 
 ### Ping to 8.8.8.8
 

@@ -43,3 +43,5 @@ To avoid this warning, the server would need a valid certificate issued by a tru
 ## Conclusion
 
 Successfully enabled HTTPS on the Nginx server and verified its functionality using curl and OpenSSL. This exercise demonstrated how TLS certificates help establish encrypted connections and authenticate servers.
+
+

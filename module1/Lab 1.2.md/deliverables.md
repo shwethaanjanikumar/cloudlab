@@ -18,16 +18,16 @@ To enable HTTPS on an Nginx web server using a self-signed TLS certificate and t
 ## TLS Certificate Details
 
 - **Type:** Self-Signed X.509
-- **Subject:** CN = Shwetha, O = Instasafe
-- **Issuer:** Same as Subject
-- **Validity:** 07 December 2026 – 07 December 2027
+- **Subject:** Shwetha , Instasafe Lab
+- **Issuer:** Same as subject ( self signed )
+- **Validity:** 7 December 2026 – 7 December 2027
 - **Public Key:** RSA 2048-bit
 - **Signature Algorithm:** SHA256 with RSA
 
 ## Testing and Observations
 
 - HTTP request returned `200 OK`.
-- HTTPS request also returned `200 OK` when tested using `curl -k`.
+- HTTPS request also returned `200 OK` when tested using curl -k.
 - OpenSSL confirmed a successful TLS 1.3 handshake.
 - The cipher suite negotiated was `TLS_AES_256_GCM_SHA384`.
 - Certificate verification returned error 18 because the certificate was self-signed.

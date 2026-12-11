@@ -38,7 +38,7 @@ A self-signed certificate is generated and signed by the server itself rather th
 
 The `-k` option in curl skips certificate verification and allows the HTTPS connection to continue.
 
-To avoid this warning, the server would need a valid certificate issued by a trusted CA, configured for its domain name.
+
 
 ## Conclusion
 

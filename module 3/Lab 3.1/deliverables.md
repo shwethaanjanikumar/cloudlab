@@ -10,9 +10,9 @@ To deploy Uptime Kuma using Docker, configure monitors for lab VMs, simulate a s
 - Pulled and deployed the Uptime Kuma Docker image.
 - Accessed the dashboard through port 3001.
 - Created three monitors for VM2:
-    **HTTP(s) Monitor:** Lab Nginx Server – checks Nginx availability.
-    **TCP Port Monitor:** Lab SSH Port – checks SSH port 22 availability.
-    **Ping Monitor:** Lab VM Reachability – checks VM network reachability.
+    - **HTTP(s) Monitor:** Lab Nginx Server – checks Nginx availability.
+    - **TCP Port Monitor:** Lab SSH Port – checks SSH port 22 availability.
+    - **Ping Monitor:** Lab VM Reachability – checks VM network reachability.
 - Stopped Nginx on VM2 to simulate a failure.
 - Observed the DOWN alert and incident timeline.
 - Restarted Nginx and verified recovery.

@@ -1,3 +1,6 @@
 [submodule "module4/Lab 4.1/cogs-support-lab-tickets"]
 	path = module4/Lab 4.1/cogs-support-lab-tickets
 	url = https://github.com/shwethaanjanikumar/cogs-support-lab-tickets.git
+[submodule "module4/Lab 4.2/cogs-lab-portfolio"]
+	path = module4/Lab 4.2/cogs-lab-portfolio
+	url = https://github.com/shwethaanjanikumar/cogs-lab-portfolio.git

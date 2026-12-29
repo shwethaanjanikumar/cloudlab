@@ -2,7 +2,6 @@
 
 ## Objective
 Configure Keycloak as a SAML Identity Provider and verify authentication using a Python Flask Service Provider.
-
 ## Work Performed
 - Created and enabled a SAML client in the `instasafe-lab` realm.
 - Configured email and groups attribute mappers.

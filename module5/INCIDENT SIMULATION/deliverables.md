@@ -3,7 +3,7 @@
 
 ## Objective
 
-Simulate a P1 production incident by making the Nginx gateway unavailable, detecting the outage using monitoring tools, documenting the incident, and restoring service.
+Simulate a P1 production incident by making the Nginx gateway unavailable, detecting the outage using monitoring tools, documenting the incident, and restoring service in 45 minutes
 
 ## Implementation
 

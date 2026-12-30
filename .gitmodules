@@ -4,3 +4,6 @@
 [submodule "module4/Lab 4.2/cogs-lab-portfolio"]
 	path = module4/Lab 4.2/cogs-lab-portfolio
 	url = https://github.com/shwethaanjanikumar/cogs-lab-portfolio.git
+[submodule "module5/INCIDENT SIMULATION/git-incident-portfolio"]
+	path = module5/INCIDENT SIMULATION/git-incident-portfolio
+	url = https://github.com/shwethaanjanikumar/git-incident-portfolio.git
